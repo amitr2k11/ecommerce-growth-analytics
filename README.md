@@ -1,96 +1,39 @@
-📊 Ecommerce Growth & Cohort Revenue Analytics (66M Events)
-🚀 Project Overview
+# E-commerce Growth & Retention Analytics | Product Case Study
 
-This project analyzes 66+ million ecommerce events to identify:
+## Product problem
 
-Funnel bottlenecks
+Find high-leverage opportunities to improve customer conversion, retention and revenue across a large e-commerce event dataset.
 
-Revenue optimization opportunities
+## Method
 
-Retention behavior
+Analyze 66M+ events using DuckDB, SQL and Python to build a funnel, cohort retention view, revenue analysis, price segmentation and opportunity simulations.
 
-Cohort-based lifetime value (LTV)
+## Key reported findings
 
-Built using DuckDB + SQL + Python (Pandas, Matplotlib, Seaborn).
+| Funnel stage | Users |
+|---|---:|
+| Viewed | 4,506,400 |
+| Carted | 979,983 |
+| Purchased | 485,144 |
 
-📌 1. Funnel Analysis
-Stage	Users
-Viewed	4,506,400
-Carted	979,983
-Purchased	485,144
-Conversion Rates:
+- View to cart: 21.75%; cart to purchase: 49.51%; overall: 10.77%.
+- Largest reported funnel drop is view-to-cart; prioritize a targeted investigation into friction and customer intent.
+- Reported average order value (AOV): ₹504; reported total revenue: ₹244.5M.
+- Reported first-week retention is approximately 35%; investigate early activation and repeat purchase behavior.
 
-View → Cart: 21.75%
+## Product experiments
 
-Cart → Purchase: 49.51%
+| Opportunity | Hypothesis | Primary metric | Guardrail |
+|---|---|---|---|
+| Product page friction | Clearer details and CTA could increase add-to-cart | View-to-cart rate | Return/refund rate |
+| Checkout | Reduce friction in the cart-to-purchase journey | Cart-to-purchase rate | Payment failure rate |
+| Retention | Improve first-week activation | Week-1 retention | Unsubscribe / discount cost |
+| Basket size | Test relevant cross-sell | AOV | Conversion and margin |
 
-Overall Conversion: 10.77%
+The original analysis simulated an increase in AOV to ₹600 (roughly ₹46.5M additional revenue) and a 15% relative improvement in cart conversion (roughly ₹36.5M). These are **scenario estimates**, not realized or causal impact. Validate the event definitions, user deduplication, chronology, cohort denominators and assumptions before operational use.
 
-🔍 Insight:
+## Stack
 
-Biggest drop (78%) occurs between View → Cart, indicating strong UX optimization opportunity.
+DuckDB · SQL · Python (Pandas, Matplotlib, Seaborn) · funnel/cohort/LTV analysis.
 
-💰 2. Revenue & AOV Analysis
-
-Total Revenue: ₹244.5M
-
-Average Order Value: ₹504
-
-📈 AOV Simulation:
-
-Increasing AOV to ₹600 → +₹46.5M additional revenue
-
-📈 Conversion Improvement Simulation:
-
-15% improvement in cart conversion → +₹36.5M revenue uplift
-
-🏷 3. Price Bucket Performance
-
-Best converting price range: ₹100–200
-
-📊 4. Weekly Retention Analysis
-
-Week 1 Retention: ~35%
-Retention declines steadily after week 1.
-
-📈 5. Cohort Revenue (LTV) Analysis
-
-Cohort 2020-13 cumulative revenue reached ~₹100M by Week 4.
-
-Revenue heavily concentrated in first 2 weeks.
-
-🧠 Strategic Recommendations
-
-Improve View → Cart UX (largest friction)
-
-Optimize mid-tier pricing (₹100–200 performs best)
-
-Improve early retention to maximize LTV
-
-AOV-focused strategies can drive multi-million uplift
-
-🛠 Tech Stack
-
-DuckDB
-
-SQL (CTEs, aggregations)
-
-Python (Pandas)
-
-Matplotlib & Seaborn
-
-Cohort modeling
-
-Revenue simulation modeling
-
-🎯 Business Impact
-
-This project demonstrates how data can be used not just for reporting, but for:
-
-Revenue simulation
-
-Growth modeling
-
-Conversion optimization
-
-Cohort-based monetization strategy
+This independent case study demonstrates the translation of analytics into prioritized product hypotheses. Actual impact would require controlled experimentation and appropriate tracking.
